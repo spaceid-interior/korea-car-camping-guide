@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spaceid-interior.github.io/korea-car-camping-guide/sitemap.xml
